@@ -1,0 +1,16 @@
+python-dotenv
+requests
+openai
+google-genai
+google-api-python-client
+google-auth-oauthlib
+pytrends
+feedparser
+yfinance
+pandas
+matplotlib
+pillow
+edge-tts
+faster-whisper
+moviepy
+tqdm
